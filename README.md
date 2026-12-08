@@ -38,7 +38,7 @@ This is a port of [prsyahmi/v380](https://github.com/prsyahmi/v380) with signifi
 | `--port` | `8800` | No | Camera port |
 | `--source` | `lan` | No | Connection source: `lan` or `cloud` |
 | `--output` | `rtsp` | No | Output mode: `video`, `audio`, or `rtsp` |
-| `--enable-onvif` | `false` | No | Enable ONVIF server (requires `output=rtsp`) |
+| `--enable-onvif` | `true` | No | Enable ONVIF server (requires `output=rtsp`) |
 | `--enable-api` | `false` | No | Enable Web UI and REST API |
 | `--enable-mjpeg` | `false` | No | Enable Mjpeg stream |
 | `--rtsp-port` | `8554` | No | RTSP server port |

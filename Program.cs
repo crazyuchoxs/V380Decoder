@@ -26,7 +26,7 @@ if (args.Length > 0)
     string ip = ArgParser.GetArg(args, "--ip", "");
     string source = ArgParser.GetArg(args, "--source", "lan");
     string output = ArgParser.GetArg(args, "--output", "rtsp");
-    bool enableOnvif = ArgParser.GetArg(args, "--enable-onvif", false);
+    bool enableOnvif = ArgParser.GetArg(args, "--enable-onvif", true);
     bool enableApi = ArgParser.GetArg(args, "--enable-api", false);
     bool enableMjpeg = ArgParser.GetArg(args, "--enable-mjpeg", false);
     int rtspPort = ArgParser.GetArg(args, "--rtsp-port", 8554);
@@ -206,7 +206,7 @@ SERVER OPTIONS:
   --http-port <number>   Web API server port (default: 8080)
                          Example: --http-port 8080
   
-  --enable-onvif         Enable ONVIF server (experimental) (default: false)
+  --enable-onvif         Enable ONVIF server (experimental) (default: true)
                          Works only with --output rtsp
                          Tested with Onvif Device Manager (ODM)
 
